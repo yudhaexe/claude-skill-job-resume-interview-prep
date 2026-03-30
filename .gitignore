@@ -1,0 +1,15 @@
+# Job Prep & Resume Library Folder
+library/*
+!library/.gitkeep
+
+# Output artifacts (Generated Resumes, Cautions, etc.)
+output/*
+!output/.gitkeep
+
+# Target Jobs
+jobs/*
+!jobs/.gitkeep
+
+# System/IDE Files
+.DS_Store
+.vscode/
